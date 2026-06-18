@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sleep Debt Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h1>😴 Sleep Debt Calculator</h1>
+    <p>Track your weekly sleep and compare it to your ideal goal.</p>
+
+    <div class="days">
+
+      <input type="number" id="monday" placeholder="Monday Hours">
+      <input type="number" id="tuesday" placeholder="Tuesday Hours">
+      <input type="number" id="wednesday" placeholder="Wednesday Hours">
+      <input type="number" id="thursday" placeholder="Thursday Hours">
+      <input type="number" id="friday" placeholder="Friday Hours">
+      <input type="number" id="saturday" placeholder="Saturday Hours">
+      <input type="number" id="sunday" placeholder="Sunday Hours">
+
+    </div>
+
+    <div class="ideal">
+      <label>Ideal Sleep Per Night</label>
+      <input type="number" id="idealSleep" value="8">
+    </div>
+
+    <button onclick="calculateSleepDebt()">
+      Calculate Sleep Debt
+    </button>
+
+    <div id="result" class="result">
+      <h2>Results</h2>
+      <p id="actual"></p>
+      <p id="ideal"></p>
+      <p id="status"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
